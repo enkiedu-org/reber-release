@@ -2,7 +2,7 @@
 
 # Reber
 
-**Reber – Your Privacy First and Lean Dashboard.** A Firefox new-tab page with clock, search,
+**Reber – Your Privacy First, Full Customizable and Lean Dashboard.** A Firefox new-tab page with clock, search,
 weather, Markdown notes, shortcuts, Super Productivity tasks and a Pomodoro timer. It costs no
 more resources than a static HTML page: no UI framework, no background work while the tab is
 hidden, no telemetry. Developed by Mesut Dalin, MIT licence.
