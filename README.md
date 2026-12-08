@@ -47,12 +47,11 @@ The task widget talks to the local REST API of the
 [Super Productivity](https://super-productivity.com/) desktop app (SP), which must be running.
 Nothing leaves your computer: Reber only contacts `http://127.0.0.1:3876`.
 
-> **Currently SP needs a small upstream change.** SP rejects every request that comes from a
-> browser extension; a fix has been proposed to the SP project. Until an SP release contains it,
-> Reber reports "Super Productivity answers but refuses Reber"; everything else in Reber works
-> without SP.
+Every SP release with the local REST API works. SP refuses requests that carry a web page's
+origin; Reber removes the origin from its own requests to `127.0.0.1` and `localhost` only, so
+web pages stay refused. This is why Firefox asks for access to these two hosts.
 
-With an SP version that contains the change:
+To connect:
 
 1. In SP open **Settings → Misc**, switch on **Enable local REST API** and copy the
    **Access Token** shown there.
@@ -68,7 +67,8 @@ With an SP version that contains the change:
 | `storage`, `unlimitedStorage` | settings, notes, wallpapers and caches in your Firefox profile |
 | `search` | lists your installed search engines and runs a search with the one you pick |
 | `alarms` | weekly wallpaper refresh and the Pomodoro phase end without a background timer |
-| host permissions (below) | download wallpapers and their pool from Wallhaven |
+| host permissions (below) | download wallpapers and their pool from Wallhaven; reach Super Productivity on your computer |
+| `declarativeNetRequestWithHostAccess` | removes the origin from Reber's own requests to Super Productivity, nothing else |
 | `notifications` (optional) | asked when you switch on Pomodoro notifications |
 | site access `<all_urls>` (optional) | asked when you add a shortcut, to read that site's name and icon once |
 
@@ -77,6 +77,7 @@ Host permissions in the manifest:
 - `https://wallhaven.cc/*`
 - `https://w.wallhaven.cc/*`
 - `https://icons.duckduckgo.com/*` (the icon fallback sends no CORS headers)
+- `http://127.0.0.1/*`, `http://localhost/*` (Super Productivity on your computer)
 - `<all_urls>` (optional, see above)
 
 ## Privacy: which hosts Reber contacts and when

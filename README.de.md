@@ -49,12 +49,12 @@ Das Aufgaben-Widget spricht mit der lokalen REST-API der Desktop-App
 [Super Productivity](https://super-productivity.com/) (SP), die dafür laufen muss. Nichts
 verlässt deinen Computer: Reber spricht nur mit `http://127.0.0.1:3876`.
 
-> **Zurzeit braucht SP eine kleine Änderung.** SP lehnt jede Anfrage ab, die von einer
-> Browser-Erweiterung kommt; eine Korrektur ist beim SP-Projekt vorgeschlagen. Bis eine
-> SP-Version sie enthält, meldet Reber „Super Productivity antwortet, lehnt Reber aber ab“;
-> alles andere in Reber funktioniert ohne SP.
+Jede SP-Version mit lokaler REST-API funktioniert. SP lehnt Anfragen mit der Herkunft (Origin)
+einer Webseite ab; Reber entfernt die Herkunft nur aus seinen eigenen Anfragen an `127.0.0.1`
+und `localhost`, Webseiten bleiben also abgewiesen. Deshalb fragt Firefox nach Zugriff auf
+diese beiden Hosts.
 
-Mit einer SP-Version, die die Änderung enthält:
+So verbindest du:
 
 1. In SP **Einstellungen → Sonstiges (Misc)** öffnen, **Enable local REST API** einschalten und
    den angezeigten **Access Token** kopieren.
@@ -70,7 +70,8 @@ Mit einer SP-Version, die die Änderung enthält:
 | `storage`, `unlimitedStorage` | Einstellungen, Notizen, Hintergrundbilder und Zwischenspeicher in deinem Firefox-Profil |
 | `search` | listet deine installierten Suchmaschinen und sucht mit der gewählten |
 | `alarms` | wöchentlicher Wechsel des Bildervorrats und Ende einer Pomodoro-Phase ohne Hintergrund-Timer |
-| Host-Berechtigungen (unten) | Bildersuche und Bilder von Wallhaven laden |
+| Host-Berechtigungen (unten) | Bildersuche und Bilder von Wallhaven laden; Super Productivity auf deinem Computer erreichen |
+| `declarativeNetRequestWithHostAccess` | entfernt die Herkunft aus Rebers eigenen Anfragen an Super Productivity, sonst nichts |
 | `notifications` (optional) | wird erfragt, wenn du Pomodoro-Benachrichtigungen einschaltest |
 | Website-Zugriff `<all_urls>` (optional) | wird erfragt, wenn du eine Kachel hinzufügst, um einmal Name und Symbol der Website zu lesen |
 
@@ -79,6 +80,7 @@ Host-Berechtigungen im Manifest:
 - `https://wallhaven.cc/*`
 - `https://w.wallhaven.cc/*`
 - `https://icons.duckduckgo.com/*` (der Symbol-Ersatz sendet keine CORS-Header)
+- `http://127.0.0.1/*`, `http://localhost/*` (Super Productivity auf deinem Computer)
 - `<all_urls>` (optional, siehe oben)
 
 ## Datenschutz: welche Hosts Reber wann kontaktiert
