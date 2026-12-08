@@ -12,19 +12,20 @@ Dieses Repository enthält nur die signierten Versionen. English: [README.md](RE
 
 ## Installieren
 
-Reber braucht Firefox 140 (ESR) oder neuer unter Linux, Windows oder macOS. Die Erweiterung ist
-von Mozilla signiert, aber nicht auf addons.mozilla.org gelistet; du installierst sie von der öffentlichen
-Download-Seite.
+Reber braucht Firefox 140 (ESR) oder neuer unter Linux, Windows oder macOS.
 
-1. Öffne die [neueste Version](https://github.com/enkiedu-org/reber-release/releases/latest) und lade
-   `reber-X.Y.Z.xpi` herunter.
-2. Ziehe die Datei in ein Firefox-Fenster. Alternativ: `about:addons` öffnen, auf das
-   Zahnrad klicken, **Add-on aus Datei installieren…** wählen und die Datei auswählen.
-3. Mit **Hinzufügen** bestätigen. Einen neuen Tab öffnen. Fragt Firefox, ob die geänderte
+1. Öffne [Reber auf addons.mozilla.org](https://addons.mozilla.org/firefox/addon/reber@enkiedu.org/)
+   und klicke auf **Zu Firefox hinzufügen**.
+2. Mit **Hinzufügen** bestätigen. Einen neuen Tab öffnen. Fragt Firefox, ob die geänderte
    Neuer-Tab-Seite bleiben soll, **Änderungen beibehalten** wählen.
 
-Updates kommen von selbst: Firefox prüft regelmäßig die neueste Version. Sofort prüfen:
-`about:addons` öffnen, auf das Zahnrad klicken und **Auf Updates überprüfen** wählen.
+Updates kommen von selbst über addons.mozilla.org. Sofort prüfen: `about:addons` öffnen, auf
+das Zahnrad klicken und **Auf Updates überprüfen** wählen.
+
+Alternativ gibt es jede Version auch als signierte Datei `reber-X.Y.Z.xpi` auf der
+[Download-Seite](https://github.com/enkiedu-org/reber-release/releases/latest): in ein
+Firefox-Fenster ziehen. So vor Version 1.4.0 installierte Kopien wechseln mit ihrem nächsten
+Update von selbst zu addons.mozilla.org.
 
 ## Super Productivity verbinden
 

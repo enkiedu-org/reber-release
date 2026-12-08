@@ -11,18 +11,20 @@ This repository holds only the signed releases. Deutsch: [README.de.md](README.d
 
 ## Install
 
-Reber needs Firefox 140 (ESR) or newer on Linux, Windows or macOS. It is signed by Mozilla but
-not listed on addons.mozilla.org; you install it from the public download page.
+Reber needs Firefox 140 (ESR) or newer on Linux, Windows or macOS.
 
-1. Open the [latest release](https://github.com/enkiedu-org/reber-release/releases/latest) and download
-   `reber-X.Y.Z.xpi`.
-2. Drag the file into a Firefox window. Alternatively open `about:addons`, click the gear icon
-   and choose **Install Add-on From File…**, then pick the file.
-3. Confirm with **Add**. Open a new tab. If Firefox asks whether to keep the changed new-tab
+1. Open [Reber on addons.mozilla.org](https://addons.mozilla.org/firefox/addon/reber@enkiedu.org/)
+   and click **Add to Firefox**.
+2. Confirm with **Add**. Open a new tab. If Firefox asks whether to keep the changed new-tab
    page, choose **Keep changes**.
 
-Updates install themselves: Firefox checks the latest release regularly. To check right away,
-open `about:addons`, click the gear icon and choose **Check for Updates**.
+Updates install themselves from addons.mozilla.org. To check right away, open `about:addons`,
+click the gear icon and choose **Check for Updates**.
+
+Alternatively, every version is also available as signed file `reber-X.Y.Z.xpi` on the
+[download page](https://github.com/enkiedu-org/reber-release/releases/latest): drag it into a
+Firefox window. Copies installed this way before version 1.4.0 move to addons.mozilla.org with
+their next update by themselves.
 
 ## Connect Super Productivity
 
