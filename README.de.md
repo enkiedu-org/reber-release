@@ -14,7 +14,7 @@ Dieses Repository enthält nur die signierten Versionen. English: [README.md](RE
 
 Reber braucht Firefox 140 (ESR) oder neuer unter Linux, Windows oder macOS.
 
-1. Öffne [Reber auf addons.mozilla.org](https://addons.mozilla.org/firefox/addon/reber@enkiedu.org/)
+1. Öffne [Reber auf addons.mozilla.org](https://addons.mozilla.org/firefox/addon/reber_dashboard/)
    und klicke auf **Zu Firefox hinzufügen**.
 2. Mit **Hinzufügen** bestätigen. Einen neuen Tab öffnen. Fragt Firefox, ob die geänderte
    Neuer-Tab-Seite bleiben soll, **Änderungen beibehalten** wählen.
