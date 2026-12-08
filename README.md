@@ -5,9 +5,24 @@
 **Reber – Your Privacy First, Full Customizable and Lean Dashboard.** A Firefox new-tab page with clock, search,
 weather, Markdown notes, shortcuts, Super Productivity tasks and a Pomodoro timer. It costs no
 more resources than a static HTML page: no UI framework, no background work while the tab is
-hidden, no telemetry. Developed by Mesut Dalin, MIT licence.
+hidden, no telemetry. Developed by Enkiedu Development (Mesut Dalin), MIT licence.
 
 This repository holds only the signed releases. Deutsch: [README.de.md](README.de.md)
+
+## What you get
+
+*Privacy first. Lean. Fully customisable. Make it yours.*
+
+- Clock with the date in your language's format (long, short or numeric) and a greeting for
+  the time of day: friendly, nerdy, funny or motivating phrases, with your name if you like.
+- Search with the engines installed in your Firefox; weather from Open-Meteo, compact with three
+  days in a narrow sidebar.
+- Markdown notes with a trash that keeps deleted notes for 30 days.
+- Shortcuts with the site's name and icon: round or rounded square, names always or on hover,
+  centred or aligned left or right.
+- Super Productivity tasks and a Pomodoro timer; wallpapers from Wallhaven or your own images.
+- Layout: sidebars locked to the same width keep the centre centred, the gap is adjustable and
+  the page never scrolls. Light and dark theme, German and English, Firefox Sync.
 
 ## Install
 
@@ -46,20 +61,6 @@ With an SP version that contains the change:
    **Test connection**. Reber answers "Connected to Super Productivity."
 3. Click **Edit mode** → **Add widget** → **Tasks** and place the widget.
 
-## Get an Unsplash key (optional)
-
-Wallpapers come from Wallhaven by default, which needs no key. To use Unsplash instead:
-
-1. Sign in at [unsplash.com/developers](https://unsplash.com/developers) and click
-   **Your apps → New Application**.
-2. Accept the API terms, give the application a name (for example "Reber for me") and create it.
-3. Copy the **Access Key** from the application page (not the Secret Key).
-4. In Reber open settings → **Background**, set **Source** to **Unsplash (own key)** and paste
-   the key into **Unsplash access key**.
-
-A new application is in demo mode with 50 requests per hour; Reber needs a few per week.
-The key stays on this computer: it is never synced or exported.
-
 ## Permissions
 
 | Permission | Why |
@@ -67,7 +68,7 @@ The key stays on this computer: it is never synced or exported.
 | `storage`, `unlimitedStorage` | settings, notes, wallpapers and caches in your Firefox profile |
 | `search` | lists your installed search engines and runs a search with the one you pick |
 | `alarms` | weekly wallpaper refresh and the Pomodoro phase end without a background timer |
-| host permissions (below) | download wallpapers and their pool from Wallhaven and Unsplash |
+| host permissions (below) | download wallpapers and their pool from Wallhaven |
 | `notifications` (optional) | asked when you switch on Pomodoro notifications |
 | site access `<all_urls>` (optional) | asked when you add a shortcut, to read that site's name and icon once |
 
@@ -75,8 +76,6 @@ Host permissions in the manifest:
 
 - `https://wallhaven.cc/*`
 - `https://w.wallhaven.cc/*`
-- `https://api.unsplash.com/*`
-- `https://images.unsplash.com/*`
 - `https://icons.duckduckgo.com/*` (the icon fallback sends no CORS headers)
 - `<all_urls>` (optional, see above)
 
@@ -89,7 +88,6 @@ while the caches are fresh.
 |------|---------|------|
 | `127.0.0.1:3876` (Super Productivity on your computer) | read, add and complete tasks, time tracking | when a tab opens or becomes visible and the task list is stale, on refresh, on your actions |
 | `wallhaven.cc`, `w.wallhaven.cc` | wallpaper search and images | weekly pool refresh, and "Change wallpaper now" when the pool is used up |
-| `api.unsplash.com`, `images.unsplash.com` | the same, only if you chose Unsplash | as Wallhaven; Unsplash's download counter is called as its terms require |
 | `api.open-meteo.com`, `geocoding-api.open-meteo.com` | weather and place search | at most once per hour while a tab is open; place search in the settings |
 | the site of a shortcut | its name and icon | once, when you add a shortcut or change its address, and only with site access |
 | `cdn.jsdelivr.net` (dashboard-icons) | coloured logo if the site has no large icon | once, as above |
@@ -99,5 +97,5 @@ Search engines are contacted only when you submit a search, as in Firefox itself
 
 **Data at rest.** Settings, notes, task cache and wallpapers are stored unencrypted in your
 Firefox profile, like the rest of your browser data. Full-disk encryption of your computer is
-recommended. Firefox Sync, if you use it, encrypts end to end. The SP token and the Unsplash key
-are never synced and never part of an export.
+recommended. Firefox Sync, if you use it, encrypts end to end. The SP token is never
+synced and never part of an export.
