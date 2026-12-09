@@ -49,7 +49,8 @@ Nothing leaves your computer: Reber only contacts `http://127.0.0.1:3876`.
 
 Every SP release with the local REST API works. SP refuses requests that carry a web page's
 origin; Reber removes the origin from its own requests to `127.0.0.1` and `localhost` only, so
-web pages stay refused. This is why Firefox asks for access to these two hosts.
+web pages stay refused. This is why Firefox asks for access to these two hosts; after an update from an older version
+Reber shows **Allow access** once in the task tile.
 
 To connect:
 

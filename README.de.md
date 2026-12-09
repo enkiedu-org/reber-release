@@ -52,7 +52,8 @@ verlässt deinen Computer: Reber spricht nur mit `http://127.0.0.1:3876`.
 Jede SP-Version mit lokaler REST-API funktioniert. SP lehnt Anfragen mit der Herkunft (Origin)
 einer Webseite ab; Reber entfernt die Herkunft nur aus seinen eigenen Anfragen an `127.0.0.1`
 und `localhost`, Webseiten bleiben also abgewiesen. Deshalb fragt Firefox nach Zugriff auf
-diese beiden Hosts.
+diese beiden Hosts; nach einem Update von einer älteren Version zeigt Reber einmal
+**Zugriff erlauben** in der Aufgaben-Kachel.
 
 So verbindest du:
 
