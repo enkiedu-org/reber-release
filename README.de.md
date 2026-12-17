@@ -62,7 +62,8 @@ So verbindest du:
 2. In Reber auf das Zahnrad (**Einstellungen öffnen**) → **Super Productivity** klicken. Die
    Adresse `http://127.0.0.1:3876` lassen, den Token bei **Access Token** einfügen und
    **Verbindung testen** klicken. Reber meldet „Verbunden mit Super Productivity.“
-3. **Bearbeitungsmodus** → **Widget hinzufügen** → **Aufgaben** wählen und das Widget platzieren.
+3. **Bearbeitungsmodus** öffnen, im gewünschten Bereich auf das gestrichelte **+**-Feld klicken →
+   **Aufgaben** wählen.
 
 ## Berechtigungen
 

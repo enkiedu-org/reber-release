@@ -59,7 +59,7 @@ To connect:
 2. In Reber click the gear icon (**Open settings**) → **Super Productivity**. Keep the address
    `http://127.0.0.1:3876`, paste the token into **Access token** and click
    **Test connection**. Reber answers "Connected to Super Productivity."
-3. Click **Edit mode** → **Add widget** → **Tasks** and place the widget.
+3. Click **Edit mode**, then the dashed **+** box where the widget should go → **Tasks**.
 
 ## Permissions
 
